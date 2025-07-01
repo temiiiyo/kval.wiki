@@ -14,7 +14,9 @@
 Настроить: 1. Дисплей видеопамять макс. 128 мб
 
 
-## 2. Носители IDE 20 Ubuntu
+## 2. SSH
+
+https://www.nic.ru/help/kak-ustanovit6-i-nastroit6-ssh-v-ubuntu-poshagovaya-instrukciya_11698.html?utm_source=google.com&utm_medium=organic&utm_campaign=google.com&utm_referrer=google.com
 
 
 ## 3. Адаптер 1 - NAT, Адаптер 2 - вирт. адаптер хоста #2
