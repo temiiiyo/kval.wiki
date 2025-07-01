@@ -16,7 +16,18 @@
 
 ## 2. SSH
 
-https://www.nic.ru/help/kak-ustanovit6-i-nastroit6-ssh-v-ubuntu-poshagovaya-instrukciya_11698.html?utm_source=google.com&utm_medium=organic&utm_campaign=google.com&utm_referrer=google.com
+**https://www.nic.ru/help/kak-ustanovit6-i-nastroit6-ssh-v-ubuntu-poshagovaya-instrukciya_11698.html?utm_source=google.com&utm_medium=organic&utm_campaign=google.com&utm_referrer=google.com**
+
+
+Прописать команды как на сайте 
+На последнем пункте останавливаемся 
+В настройках сети добавить SSH порт 2222 гостя 22
+далее уже на Windows открываем cmd и прописываем **<ssh имя_пользователя@127.0.0.1 -p 2222>**
+Должно вылезти такое сообщение:
+**Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-139-generic x86_64)**
+
+ 
+
 
 
 ## 3. Адаптер 1 - NAT, Адаптер 2 - вирт. адаптер хоста #2
@@ -60,14 +71,14 @@ https://www.nic.ru/help/kak-ustanovit6-i-nastroit6-ssh-v-ubuntu-poshagovaya-inst
 
 
 ## 4.Резервное копирование:
-tar cvpzf backup.tgz –exclude=/proc –exclude=/lost+found –exclude=/backup.tgz –exclude=/mnt –exclude=/sys –exclude=/web /
+**tar cvpzf backup.tgz –exclude=/proc –exclude=/lost+found –exclude=/backup.tgz –exclude=/mnt –exclude=/sys –exclude=/web /**
 
 ## 5. Точки восстановления системы:
 Создание точек восстановления системы подразумевается в ОС Windows. В Linux это не предусмотрено, только резервное копирование
 
 
 ## 6.Создание группы пользователей:
-sudo apt install gnome-system-tools
+**sudo apt install gnome-system-tools**
 
 Настройки - Пользователи
 
